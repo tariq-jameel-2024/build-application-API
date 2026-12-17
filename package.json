@@ -1,0 +1,26 @@
+{
+  "name": "build-application-api",
+  "version": "1.0.0",
+  "description": "Local-first synthetic Recruitment Portal Application REST API built with Node.js and Express.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js",
+    "seed:force": "node scripts/seed.js --force",
+    "test": "node --test tests/*.test.js",
+    "verify": "node scripts/verify-api.js"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "synthetic-data",
+    "local-first",
+    "recruitment-portal"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
